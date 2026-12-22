@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main() {
+    printf("this is my first day to use github\n");
+    printf("and i want to say something to me\n");
+    printf("i dont think i will become a programmer who can solve  all problems in the world\n");
+    printf("but i will do my best and put all my heart into it\n");
+    printf("and just because now i love it!\n");
+    //我好菜啊哈哈哈哈哈 我连GitHub都不会用 我连怎么调试运行都不知道哈哈哈哈哈哈哈哈
+    //功能真的好多好多 但是我真的一个都不会用
+    return 0;
+    //研究了非常久才会用了。。。。。
+}
